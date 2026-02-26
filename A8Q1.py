@@ -1,0 +1,12 @@
+import numpy as np
+v1 = np.random.randint(0, 50, 10)
+v2 = np.random.randint(0, 50, 10)
+print("v1:", v1)
+print("v2:", v2)
+mx = max(v1.max(), v2.max())
+mn = min(v1.min(), v2.min())
+combained = np.concatenate((v1,v2))
+count_bet = np.sum((combained > mn) & (combained < mx))
+print("Max value:",mx)
+print("Min value:",mn)
+print("Elements between min and max:",count_bet)
